@@ -1,393 +1,287 @@
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "b5255c6f8ff263806263b62cd1af5e811ae7cb5f"
+git-tree-sha1 = "c09f381b764cd5040ff08c5f712bd2d453112d97"
 march = "apple_m1"
 os = "macos"
 
     [[msolve.download]]
-    sha256 = "e8f2ac41c20825d12769e9416b3a6bbb50622111b21dfd55a89336f615ba3ed7"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-apple-darwin-march+apple_m1.tar.gz"
+    sha256 = "aa27fd222522f14572c96e7b5f029167c57896d44bff1210e69b706e3548fb0c"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-apple-darwin-march+apple_m1.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "66facf377497ca836145d0b145f6b7b18e2db97d"
+git-tree-sha1 = "5117b3ad7e0b5c54e0b44fd864de827713ae91d6"
 march = "armv8_0"
 os = "macos"
 
     [[msolve.download]]
-    sha256 = "8e71c38fad1ec2ddea32050071dfc86b29cc01b524f9cc0bfc8e757c21ce9b62"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-apple-darwin-march+armv8_0.tar.gz"
+    sha256 = "0805b9ff9ec47faf5e109c9d6f70bc09ab190d25075288eda6041b797d53a0c7"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-apple-darwin-march+armv8_0.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "206dd8b84a7fb463172c94b79fa130d0c2c650ec"
+git-tree-sha1 = "ce627dd08622608171149efa79ccc3a6c2357bdf"
 libc = "glibc"
 march = "a64fx"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "467af9cbbd796cfd42a2e3573a5b170798adc55f07ded957f6f30508ee8efe84"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-linux-gnu-march+a64fx.tar.gz"
+    sha256 = "9f3c14ad14391002e8ccb439f14b53392546a6fbcdaaef4a0824bbaea4991f4a"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-linux-gnu-march+a64fx.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "3c259036f7e39890c823f42d5e1bcc0415a1d6d1"
+git-tree-sha1 = "29bb92080758c6a14e373080189bc918d27b541b"
 libc = "glibc"
 march = "armv8_0"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "59a113af5be1484722994c384de9ef6a799a62cd4f7fd8548fdd44ebb3e6ef06"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-linux-gnu-march+armv8_0.tar.gz"
+    sha256 = "6a65b578a1bd962ba0cfe4af83343956782481dd7dfd8565a16f2457133a7508"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-linux-gnu-march+armv8_0.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "c261ddfc876c295b9a867c2c194d9b7ef4c45a1b"
+git-tree-sha1 = "97e5341cf527e5c6ddf66e498e5c462c68facc8c"
 libc = "glibc"
 march = "armv8_1"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "cb35acf34280b0f82db4d17d0dfb0c2658c080e2535c01e62da9d0e98d0f023c"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-linux-gnu-march+armv8_1.tar.gz"
+    sha256 = "20a3caf80d14672d8bbf48221172c0a62a251507925fd579fc0be639fe40f83d"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-linux-gnu-march+armv8_1.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "06326629ee2333788a56df9502c3e9eaafd9eb14"
+git-tree-sha1 = "ba80277b89e8d76f40510b18c9b71cce57866b03"
 libc = "glibc"
 march = "armv8_2_crypto"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "d8e7ee2311a2cf7cad5e2d1f468e76c6cd406f7f38b24bd0f905cbf14544eae7"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-linux-gnu-march+armv8_2_crypto.tar.gz"
+    sha256 = "af53810fc01736f05193a0b80cffdb1d0ab6db75a4d7dd9bceff1f7cdf629429"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-linux-gnu-march+armv8_2_crypto.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "2b5f0ed98163d7260388d497ab55d3c5d6d6b180"
+git-tree-sha1 = "c693e3e942dd95b470ffefdb3b43dc931378fc85"
 libc = "musl"
 march = "armv8_0"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "d09c6d2a3e28ecbc774b439c51ab18849074021b229c7beff478aa6949e12ccd"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-linux-musl-march+armv8_0.tar.gz"
+    sha256 = "9ea3eb0981f454109c7633b30f9f15b8f0bd37eefd22739d2b1df6bffaf277e7"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-linux-musl-march+armv8_0.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "cb9d6039483e58f9eb89312cb1b96805a6ec1f10"
+git-tree-sha1 = "4f015e98dd6bcbca186d1e1af80d55f9d7e581ae"
 libc = "musl"
 march = "armv8_1"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "103e85ed1bf113f75c6dd731db346cf22b5c4a01a92c4ac6f9e1fe2bb8199bdd"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-linux-musl-march+armv8_1.tar.gz"
+    sha256 = "70974a4225eda731cef102a262d01da315bf17d62c3b2e96b1452c76c38efc34"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-linux-musl-march+armv8_1.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "6ebf5595d47837174eaa7aaf07f23a4602fa0c76"
+git-tree-sha1 = "dd03d19c1ae74c40d8114e537177fbf3166f7011"
 libc = "musl"
 march = "armv8_2_crypto"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "b0588723a7a2e1a4e79a6c011c3732b837e453fbeaae4837d0e6ebe1de9fd69b"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-linux-musl-march+armv8_2_crypto.tar.gz"
+    sha256 = "77acf745dfbf6ef9caa8c006861a3824a67ecd2278221592582b74e339f26992"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-linux-musl-march+armv8_2_crypto.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "09ceca5de52dbbf58b9c7937226aa22cda69ab54"
+git-tree-sha1 = "ac81ba991fed3eb9cea606220a375c903eea8684"
 march = "armv8_0"
 os = "freebsd"
 
     [[msolve.download]]
-    sha256 = "f4aff0e6a65829bcbb436bee69f7309bdd08fd50107ac67e531d3b34993e3627"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-unknown-freebsd-march+armv8_0.tar.gz"
+    sha256 = "7982e53944a186ad304c2874a7bf86e4cc67a6295b1c5531b1f64c6257885f9f"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-unknown-freebsd-march+armv8_0.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "21ad480dbbca973bc0baec34d37f0718353079cd"
+git-tree-sha1 = "b928d37462e9744248a45c65246944d5d3f3e93d"
 march = "armv8_1"
 os = "freebsd"
 
     [[msolve.download]]
-    sha256 = "ce7e8b218922b6400612ff2d4a84072cb7f9bc5ac4b9e1d5840f9cd1d9996566"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-unknown-freebsd-march+armv8_1.tar.gz"
+    sha256 = "f93c1ddcee3fbffa6ccb0664cc17840566ec370d7ec4e31613733452d773e99a"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-unknown-freebsd-march+armv8_1.tar.gz"
 [[msolve]]
 arch = "aarch64"
-git-tree-sha1 = "d7a1e45110ce4f4ddd7a66163f6901e5317880d5"
+git-tree-sha1 = "04e67e252be7f69ad28088a1724d0e34e994a7f2"
 march = "armv8_2_crypto"
 os = "freebsd"
 
     [[msolve.download]]
-    sha256 = "41472802e9273b6ebf88bbfb972f3c56d293a800522f8e5c128002964c0e582c"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.aarch64-unknown-freebsd-march+armv8_2_crypto.tar.gz"
-[[msolve]]
-arch = "armv6l"
-call_abi = "eabihf"
-git-tree-sha1 = "6300225017fe260f67c4b7e8cdce252cacb81a0b"
-libc = "glibc"
-march = "arm1176jzfs"
-os = "linux"
-
-    [[msolve.download]]
-    sha256 = "77a61fcd4337bfce9286176c87b06e8083b6dccdd4ffef79d0cd89afadc51c96"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.armv6l-linux-gnueabihf-march+arm1176jzfs.tar.gz"
-[[msolve]]
-arch = "armv6l"
-call_abi = "eabihf"
-git-tree-sha1 = "1fea213329ca4204d597c3b24ba1eb700f4a2583"
-libc = "musl"
-march = "arm1176jzfs"
-os = "linux"
-
-    [[msolve.download]]
-    sha256 = "888f6813365ac975178cd030b3baa53349c52dcd9ba730805abe0fd59f67dbd7"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.armv6l-linux-musleabihf-march+arm1176jzfs.tar.gz"
-[[msolve]]
-arch = "armv7l"
-call_abi = "eabihf"
-git-tree-sha1 = "9c3a04472922d3834ef849d2c9a9efcc713bcb41"
-libc = "glibc"
-march = "armv7l"
-os = "linux"
-
-    [[msolve.download]]
-    sha256 = "d2303d769cdf7cf685594a8a7a2bcbc25747e3bddb603826c40acd16a7620c6b"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.armv7l-linux-gnueabihf-march+armv7l.tar.gz"
-[[msolve]]
-arch = "armv7l"
-call_abi = "eabihf"
-git-tree-sha1 = "0378a8be583f4647b38798235ed6b6dac948f2f6"
-libc = "glibc"
-march = "neonvfpv4"
-os = "linux"
-
-    [[msolve.download]]
-    sha256 = "59256f92ba143a6985dab8fc0305146ca9ede63d9dc7d82a40b5ac1ed47d9b34"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.armv7l-linux-gnueabihf-march+neonvfpv4.tar.gz"
-[[msolve]]
-arch = "armv7l"
-call_abi = "eabihf"
-git-tree-sha1 = "7043d7986475e6fbdd47d71a2647c8e2204df6c4"
-libc = "musl"
-march = "armv7l"
-os = "linux"
-
-    [[msolve.download]]
-    sha256 = "d39447160fea187146a5c3126db83e92d9eec2cdce7b30301ad9a163c5e4dd9b"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.armv7l-linux-musleabihf-march+armv7l.tar.gz"
-[[msolve]]
-arch = "armv7l"
-call_abi = "eabihf"
-git-tree-sha1 = "ce1d92c097a67ada42051410fe1da3b1202e59db"
-libc = "musl"
-march = "neonvfpv4"
-os = "linux"
-
-    [[msolve.download]]
-    sha256 = "bf498712da7a77ef0cefc07e850b1ae21018f1afcf65f8d661cf97a473d98227"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.armv7l-linux-musleabihf-march+neonvfpv4.tar.gz"
-[[msolve]]
-arch = "i686"
-git-tree-sha1 = "aa86dd5508ff314fd81939ac71a7b36a84a506dc"
-libc = "glibc"
-march = "pentium4"
-os = "linux"
-
-    [[msolve.download]]
-    sha256 = "b9ebad2de25f6bbdcb9b6716a27bb588e3d1b1eb31c26d7c65d418091a97a00d"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.i686-linux-gnu-march+pentium4.tar.gz"
-[[msolve]]
-arch = "i686"
-git-tree-sha1 = "d0d635b447bfc916446e6ded59f27b7c57566881"
-libc = "glibc"
-march = "prescott"
-os = "linux"
-
-    [[msolve.download]]
-    sha256 = "fe3bacb786af440fb7324d4dbf8a432887d4f1410d1dd602f3720e9d3a4d955d"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.i686-linux-gnu-march+prescott.tar.gz"
-[[msolve]]
-arch = "i686"
-git-tree-sha1 = "586d7284ce7c6248ca3eaa016d43af296075cfef"
-libc = "musl"
-march = "pentium4"
-os = "linux"
-
-    [[msolve.download]]
-    sha256 = "074b2d6c2d14af50349eb724aef3dfa48fb17def3cb3f76e0512dc4553d967e1"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.i686-linux-musl-march+pentium4.tar.gz"
-[[msolve]]
-arch = "i686"
-git-tree-sha1 = "3c23d3946e4827bbd444f5c0ce8bdfb89eb84775"
-libc = "musl"
-march = "prescott"
-os = "linux"
-
-    [[msolve.download]]
-    sha256 = "42c1bdbe093a8b0ecb0a44a1fe1217538a25129deca0676f69987723a3986627"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.i686-linux-musl-march+prescott.tar.gz"
+    sha256 = "9fcb4719d87dd43221f03fa57f2b7dc240c0e7de8e48f3698b9d4a4faf0a304c"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.aarch64-unknown-freebsd-march+armv8_2_crypto.tar.gz"
 [[msolve]]
 arch = "powerpc64le"
-git-tree-sha1 = "57be1842ae6cc6d122840791006fe4ec51cf0cc7"
+git-tree-sha1 = "d69b1d197383b356a476016c15c13d4d18cb10f9"
 libc = "glibc"
 march = "power8"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "1d1cc03370271ebf839be2b04d0403c8e6ad37b8499e7acea385d135deea4c4d"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.powerpc64le-linux-gnu-march+power8.tar.gz"
+    sha256 = "2f369102da42ec62a7d6485b82e53d11ec4213289583ea948e7eb05be5a14468"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.powerpc64le-linux-gnu-march+power8.tar.gz"
 [[msolve]]
 arch = "riscv64"
-git-tree-sha1 = "a4f3f9e56c9be355d8a3217da5440142ab37cf80"
+git-tree-sha1 = "2b5c57cae14b08fc6885fdc710eddc5f73e3d749"
 libc = "glibc"
 march = "riscv64"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "edca0ed69f9d87650b61e0e6b83968f85cbd23e4ea75e9651ea34055650cae03"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.riscv64-linux-gnu-march+riscv64.tar.gz"
+    sha256 = "c41cd2713b09d8ab1ccf6067b2058046608069eb05789604fd614cef5eb33aa1"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.riscv64-linux-gnu-march+riscv64.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "b12002d3e5a112fdf5482db6c9c6c51b919e44a5"
+git-tree-sha1 = "16f7244d804f596ee97f3ef2b21ac6b7d6f7e89d"
 march = "avx"
 os = "macos"
 
     [[msolve.download]]
-    sha256 = "6c2b69c9c9a8191c53b1f67641d42f57fe0b81d310e3b0dcabfd8c13b1287b9f"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-apple-darwin-march+avx.tar.gz"
+    sha256 = "9eb6e90df7ae84f1eb1e59742cef415b86ca422f357b3899ef04bd8090f2a206"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-apple-darwin-march+avx.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "c75a4be09f0e3d2042c79a01a1a1f19052355e34"
+git-tree-sha1 = "1715b7ac076a2a3f297be37e051dd221a9cba816"
 march = "avx2"
 os = "macos"
 
     [[msolve.download]]
-    sha256 = "5a10dde0ca41d313661ed586d16d39dd7ed0442ed630343dd5ef18af554efbce"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-apple-darwin-march+avx2.tar.gz"
+    sha256 = "c4d44775a621e536ee8ca81ff34e01beae91cbeab0d86d6b2e60ec4db4e7e68f"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-apple-darwin-march+avx2.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "97a7fb5a11d24d033a90db1ee8141179e524fd24"
+git-tree-sha1 = "eddd952e56136b623eabaefa458d4c5198d6ac42"
 march = "avx512"
 os = "macos"
 
     [[msolve.download]]
-    sha256 = "53c1d2731e16d3b9128be73e027858bf57e4c94260affe1ac58052e13efff08a"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-apple-darwin-march+avx512.tar.gz"
+    sha256 = "935fb449d660f532b7cbfdc1f0a5f543ac9e587e38d750d2e00de614f2bdf77c"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-apple-darwin-march+avx512.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "77a2580852cca6a058fd1c87c4e4fd7b86311ae0"
+git-tree-sha1 = "c1f241f74c92823c47c84b81d4285bf1f7ee1933"
 march = "x86_64"
 os = "macos"
 
     [[msolve.download]]
-    sha256 = "b8d33ca9e7c370f8841085b34bf77a782f105a430f601ba3a140340a26b74b16"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-apple-darwin-march+x86_64.tar.gz"
+    sha256 = "21f46e584ee1078bb1ba99016b91ea3b36d1ec0e84eb99756b35f0e090d13d88"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-apple-darwin-march+x86_64.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "fcff97773005428ee294f2655edcf26194e5bb71"
+git-tree-sha1 = "2132806f0ae6e49b87bb42c967f5e95ab7f89157"
 libc = "glibc"
 march = "avx"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "16419f35b419348acd58ecd69fba4547e43991de2bf117fa52e9ee0bf37149db"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-linux-gnu-march+avx.tar.gz"
+    sha256 = "493d501094fee2adb2906d463f0b41bb460ab11bbcf910afe372e3554c56a56a"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-linux-gnu-march+avx.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "2df0f6d2a89248ee0b1ad83605b86cbe615404e5"
+git-tree-sha1 = "e812f249010d15d37c290445c9ae38b91be4a11f"
 libc = "glibc"
 march = "avx2"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "6375de57157cb50fabc4339fa445ac96a7e3e71104563924d7850ae65fcfb487"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-linux-gnu-march+avx2.tar.gz"
+    sha256 = "9bd96177f87b2d82e984421e624a7cdfcb843bded3a4f26a91ec8bb6c0317a61"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-linux-gnu-march+avx2.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "01f2621486d7ad5e74207906db54e40f87f59ac5"
+git-tree-sha1 = "15092d44fb991e2fc1c36696b4096cafa6886b5b"
 libc = "glibc"
 march = "avx512"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "b874265ddac2913d989f8cad675a24d85e280325534007966d7ee122a6018cd8"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-linux-gnu-march+avx512.tar.gz"
+    sha256 = "3e04b00463297d4ae81909bcd0ce47b8cc6c35201b949335adc1df4cc179d3db"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-linux-gnu-march+avx512.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "76a704391e5cd31663610df97f934212935eeb66"
+git-tree-sha1 = "2915168f4ff9d49fb47f9b2209999b685c7233cf"
 libc = "glibc"
 march = "x86_64"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "307b26639452cb8b5a810cadf5d175d48b19b991697f161293902742a44582bb"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-linux-gnu-march+x86_64.tar.gz"
+    sha256 = "de2b3edb9b0fb2561d4c15a1f45011bd67db703f8784764b047aceb2cce3cfad"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-linux-gnu-march+x86_64.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "58db79f5aa26de9bbaa475e220b3449dd23292e9"
+git-tree-sha1 = "e6036026993f5ee2a515f2720392efa8daff04d3"
 libc = "musl"
 march = "avx"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "dfdffd1e0ecf86c7e13328c605db515e525ca8180202e2db665ec742156778e5"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-linux-musl-march+avx.tar.gz"
+    sha256 = "12802d0cb27aacd22c529fc61768adb89d4ef0488f194226be9a339c1c991efa"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-linux-musl-march+avx.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "af5a853b54c6963ac6ce45c228cfb987cc431c2c"
+git-tree-sha1 = "3caf4d0b48d5ba5dd8899631e616df176ee05457"
 libc = "musl"
 march = "avx2"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "87ae6d9be789f6f16896986c8421a1aa72e0db727130e3ec7565353ff8e8a7c4"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-linux-musl-march+avx2.tar.gz"
+    sha256 = "0104c1fd30b3837fb884223a367e79584cacedb8ba08222d996e7e3b73c43f44"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-linux-musl-march+avx2.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "d4033791daf89cb89794be135de4af608ab9fde3"
+git-tree-sha1 = "0f7aeb80afaa18508e567fe65cfd937e60200008"
 libc = "musl"
 march = "avx512"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "35425cef679f816fe108286f94e85ed3df2006c88970437e7b23456b4ee07245"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-linux-musl-march+avx512.tar.gz"
+    sha256 = "e0001d2bec1d5ac8d8d488710f0e397d9e657dd2d49f896a64320694b60b9af9"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-linux-musl-march+avx512.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "f075a41bb38017324bc07b590de0af0cdd7731cd"
+git-tree-sha1 = "e895ae90b4e2411ba596020fe0aa6d9c68e661fd"
 libc = "musl"
 march = "x86_64"
 os = "linux"
 
     [[msolve.download]]
-    sha256 = "fa28b8c6383ceda2d76019ad837163eb60833dec0f1c6ff557eea68baf7047da"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-linux-musl-march+x86_64.tar.gz"
+    sha256 = "4bcf72e9424d9306099ee6d14de8bcb24320e21327af0d2db08399a7cb193bbe"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-linux-musl-march+x86_64.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "e8756f35bb7b56fc7c2ee10bc094c76866b7f729"
+git-tree-sha1 = "f6cf320e5a3041ca6e119a20fc88ea96b2685177"
 march = "avx"
 os = "freebsd"
 
     [[msolve.download]]
-    sha256 = "e35034a726bbf22ecb7d73d31a6c08662039f6f2e04bbba210199e3c5776bdfa"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-unknown-freebsd-march+avx.tar.gz"
+    sha256 = "a85f424ddb2a0e67213be8f4ab518226e0baa0afb35e87a1ec13fa3f7bfcf4c6"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-unknown-freebsd-march+avx.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "c0fa9be54827d9e7d9c78c74fab840b9c903f4a4"
+git-tree-sha1 = "5316006e78d4770c2e29cc448b0d7b260be32eb6"
 march = "avx2"
 os = "freebsd"
 
     [[msolve.download]]
-    sha256 = "fe2ff62e34be755fc80f1acc20252b3abda50cadebaef6cfa603c11a239c414c"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-unknown-freebsd-march+avx2.tar.gz"
+    sha256 = "367c8e9ac35843c1bee711c57cb34447f66ccbc674ffef0cabe9cc052efd1707"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-unknown-freebsd-march+avx2.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "9a41e9b95919859aeca5a8d76cd376c5fe3d398b"
+git-tree-sha1 = "f8cc25347d4afc74d7d4216a60623ea46103ec6f"
 march = "avx512"
 os = "freebsd"
 
     [[msolve.download]]
-    sha256 = "e60e1786528447183a2e8390a53e0ebb52a16da5ef324b990041b6664cc8484e"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-unknown-freebsd-march+avx512.tar.gz"
+    sha256 = "701a384e1b5cb32c923aa507a0d0e9760e1e539ae85fd2f745e9c86b21106e9d"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-unknown-freebsd-march+avx512.tar.gz"
 [[msolve]]
 arch = "x86_64"
-git-tree-sha1 = "72837e28d16901388d71cf22f72ef24ff6da41c3"
+git-tree-sha1 = "4b7b7fbc60155136d0efd2824a87a455c0298b45"
 march = "x86_64"
 os = "freebsd"
 
     [[msolve.download]]
-    sha256 = "a0b78f5a15cf66889827d8f6ab7d4002cba0d8fc6373ec202aff3bb9c2b7bed7"
-    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1100.0+0/msolve.v0.1100.0.x86_64-unknown-freebsd-march+x86_64.tar.gz"
+    sha256 = "9321b3f4f51c94438018eb140be06a9407bd9544ff85e9ebb1fe3053ca2e402c"
+    url = "https://github.com/JuliaBinaryWrappers/msolve_jll.jl/releases/download/msolve-v0.1200.0+0/msolve.v0.1200.0.x86_64-unknown-freebsd-march+x86_64.tar.gz"
